@@ -28,6 +28,6 @@ git clone https://github.com/DFO-Ocean-Navigator/Ocean-Navigator-Config-Tool.git
 So, you've made some changes to my lovely code that made it even more awesome. Time to send it out to the masses.
 1. Navigate to the source folder `Ocean-Navigator-Config-Tool/Config_Tool/`.
 2. Run the following: `$QT_INSTALL_DIRECTORY/static/bin/qmake -config release`.
-3. `make clean`.
-4. `make`.
+3. `make -j12 clean`.
+4. `make -j12`.
 5. You can now run the tool like so `./Config_Tool`.
